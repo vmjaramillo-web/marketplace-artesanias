@@ -1,0 +1,16 @@
+{
+  "name": "marketplace-artesanias",
+  "version": "1.0.0",
+  "description": "Marketplace de productos artesanales con Node.js y Express",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
